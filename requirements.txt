@@ -1,0 +1,2 @@
+# video-to-audio requirements
+# Note: ffmpeg must be installed separately (brew install ffmpeg on macOS)
